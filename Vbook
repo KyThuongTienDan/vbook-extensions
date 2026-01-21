@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "author": "vBook",
+    "description": ""
+  },
+  "data": [
+{
+      "name": "Tàng Thư Viện",
+      "author": "vBook",
+      "path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/master/WebnovelVN/plugin.zip",
+      "version": 11,
+      "source": "https://webnovelvn.com/",
+      "icon": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/master/WebnovelVN/icon.png",
+      "description": "Đọc truyện trên trang Tàng Thư Viện",
+      "type": "novel",
+      "locale": "vi_VN"
+    }
+  ]
+ }
